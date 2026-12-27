@@ -6,6 +6,8 @@ button, while organisers add events and see who is coming.
 
 **Live:** https://kendini-bil.github.io/
 
+![Home page with the next event, shown with the site's sample events](screenshots/home.png)
+
 ## For participants
 
 - Calendar and list of upcoming events
